@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeLink Scanner</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <span class="shield-icon">🛡️</span>
+                <h1>SafeLink Scanner</h1>
+            </div>
+        </header>
+        
+        <main>
+            <div class="current-tab-section">
+                <h3>Current Tab</h3>
+                <div class="url-display" id="currentUrl">
+                    <span class="url-text">Loading...</span>
+                    <button class="scan-btn" id="scanCurrentBtn">Scan</button>
+                </div>
+                <div class="result" id="currentResult"></div>
+            </div>
+            
+            <div class="divider"></div>
+            
+            <div class="manual-scan-section">
+                <h3>Manual URL Scan</h3>
+                <div class="input-group">
+                    <input type="url" id="manualUrl" placeholder="Enter URL to scan..." class="url-input">
+                    <button class="scan-btn" id="scanManualBtn">Scan</button>
+                </div>
+                <div class="result" id="manualResult"></div>
+            </div>
+            
+            <div class="stats-section">
+                <h3>Statistics</h3>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-label">URLs Scanned</span>
+                        <span class="stat-value" id="urlsScanned">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Threats Blocked</span>
+                        <span class="stat-value" id="threatsBlocked">0</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <div class="status-bar">
+                <span class="status-text" id="statusText">Ready to scan</span>
+                <div class="loading-spinner" id="loadingSpinner"></div>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
